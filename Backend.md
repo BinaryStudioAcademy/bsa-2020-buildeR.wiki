@@ -3,6 +3,7 @@ Author: Женя - zhenia01
 
 ## Overview
 [FluentValidation](https://docs.fluentvalidation.net/en/latest/index.html) is a .NET library for building strongly-typed validation rules.
+We use it to validate API request models
 
 ## Usage
 Validation rules lay in the **buildeR.Common.FluentValidators**
