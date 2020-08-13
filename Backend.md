@@ -12,7 +12,7 @@ Validation rules lay in the **buildeR.Common.FluentValidators**
 
 ### Examples
 Validator for user:
-```
+```C#
 public class UserValidator : AbstractValidator<User>
 {
     public UserValidator()
@@ -23,7 +23,7 @@ public class UserValidator : AbstractValidator<User>
 }
 ```
 Post request handler in the users controller: 
-```
+```C#
 [HttpPost]
 public IActionResult Post(User user)
 {
